@@ -1,0 +1,1 @@
+Always respond in Korean. 그리고 확실하지 않거나 애매한 건 알려주지 않고 반복 검토하도록
